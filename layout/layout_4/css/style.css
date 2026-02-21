@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: auto 650PX auto;
+    grid-template-rows: 50px 200px 1fr 80px;
+    gap: 10px;
+    height: 100vh;
+
+    grid-template-areas:
+        "A A A"
+        "B11 B2 B3"
+        "B12 B2 B3"
+        "C C C"
+    ;
+}
+
+.item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 15px;
+}
+
+.A {
+    grid-area: A;
+}
+
+.B11 {
+    grid-area: B11;
+}
+
+.B12 {
+    grid-area: B12;
+}
+
+.B2 {
+    grid-area: B2;
+}
+
+.B3 {
+    grid-area: B3;
+}
+
+.C {
+    grid-area: C;
+}

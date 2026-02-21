@@ -1,0 +1,42 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: auto 650px auto;
+    grid-template-rows: 50px 1fr 80px;
+    gap: 10px;
+    height: 100vh;
+}
+
+.item {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: gray;
+    font-size: 25px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 15px;
+}
+
+.A {
+    grid-column: 1/4;
+}
+
+.B1 {
+    grid-row: 2/3;
+}
+
+.B2 {
+    grid-column: 2/3;
+    grid-row: 2/3;
+}
+
+.B3 {
+    grid-row: 2/3;
+}
+
+.C {
+    grid-column: 1/4;
+}
